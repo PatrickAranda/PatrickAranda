@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hola, soy Patrick Aranda
 
-<!--
-**YellDiff/YellDiff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Egresado de Ingeniería en Informática de INACAP (Santiago, Chile). Desarrollo aplicaciones web y móviles, y **busco práctica profesional en desarrollo de software**.
 
-Here are some ideas to get you started:
+## Proyectos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Zynk](https://github.com/YellDiff/Zynk)
+
+App de organización personal para Android y Windows, con una sola base de código. Reúne tareas, calendario, eventos y suplementos, y se sincroniza en tiempo real entre el teléfono y el computador.
+
+- Verificación en dos pasos y datos aislados por usuario con Row Level Security.
+- Análisis y pruebas automáticas en cada pull request con GitHub Actions.
+
+`Flutter` `Dart` `Supabase` `PostgreSQL` `Riverpod`
+
+### FrameGym
+
+Mi proyecto de título: una plataforma web para administrar una cadena de gimnasios con varias sedes. Estuve a cargo del backend y el frontend.
+
+- Pagos con Transbank Webpay Plus, boletas en PDF y retiro en sede con código QR.
+- Rutinas, clases, membresías y tienda, con roles de atleta, entrenador y administrador.
+- Asistente de IA por texto y voz en un servicio aparte.
+
+`Next.js` `React` `TypeScript` `NestJS` `FastAPI` `Firebase`
+
+*El código es privado. Puedo mostrarlo en una entrevista.*
+
+## Tecnologías
+
+| Área | Uso |
+| --- | --- |
+| Lenguajes | TypeScript, JavaScript, Python, Dart, SQL |
+| Frontend y móvil | React, Next.js, Flutter |
+| Backend | NestJS, FastAPI |
+| Datos | Firebase (Firestore), Supabase (PostgreSQL) |
+| Herramientas | Git, GitHub Actions, Android Studio, VS Code |
+
+**Certificaciones:** AWS Academy Cloud Foundations · Cisco CCNA: Introduction to Networks · Especialidades INACAP en Desarrollo Full Stack, Bases de Datos y Arquitectura Cloud
+
+## Contacto
+
+[patrickjordanarandarodriguez@gmail.com](mailto:patrickjordanarandarodriguez@gmail.com)
