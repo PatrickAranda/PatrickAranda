@@ -23,8 +23,6 @@ Mi proyecto de título: una plataforma web para administrar una cadena de gimnas
 
 `Next.js` `React` `TypeScript` `NestJS` `FastAPI` `Firebase`
 
-*El repositorio presenta el proyecto y su arquitectura. El código es privado; puedo mostrarlo en una entrevista.*
-
 ## Tecnologías
 
 | Área | Uso |
