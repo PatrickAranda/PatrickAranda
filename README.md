@@ -4,7 +4,7 @@ Egresado de Ingeniería en Informática de INACAP (Santiago, Chile). Desarrollo 
 
 ## Proyectos
 
-### [Zynk](https://github.com/YellDiff/Zynk)
+### [Zynk](https://github.com/PatrickAranda/Zynk)
 
 App de organización personal para Android y Windows, con una sola base de código. Reúne tareas, calendario, eventos y suplementos, y se sincroniza en tiempo real entre el teléfono y el computador.
 
@@ -13,7 +13,7 @@ App de organización personal para Android y Windows, con una sola base de códi
 
 `Flutter` `Dart` `Supabase` `PostgreSQL` `Riverpod`
 
-### FrameGym
+### [FrameGym](https://github.com/PatrickAranda/framegym)
 
 Mi proyecto de título: una plataforma web para administrar una cadena de gimnasios con varias sedes. Estuve a cargo del backend y el frontend.
 
@@ -23,7 +23,7 @@ Mi proyecto de título: una plataforma web para administrar una cadena de gimnas
 
 `Next.js` `React` `TypeScript` `NestJS` `FastAPI` `Firebase`
 
-*El código es privado. Puedo mostrarlo en una entrevista.*
+*El repositorio presenta el proyecto y su arquitectura. El código es privado; puedo mostrarlo en una entrevista.*
 
 ## Tecnologías
 
@@ -39,4 +39,4 @@ Mi proyecto de título: una plataforma web para administrar una cadena de gimnas
 
 ## Contacto
 
-[patrickjordanarandarodriguez@gmail.com](mailto:patrickjordanarandarodriguez@gmail.com)
+[patrickjordanarandarodriguez@gmail.com](mailto:patrickjordanarandarodriguez@gmail.com) · [LinkedIn](https://www.linkedin.com/in/patrick-aranda-rodriguez-366a8a458/)
